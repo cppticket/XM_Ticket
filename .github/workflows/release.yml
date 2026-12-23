@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SOURCE_REPOSITORY: Hanzzkj652/XM_Ticket
+  SOURCE_REPOSITORY: As2zk/XM_Ticket
   PYTHON_VERSION: "3.12"
   RELEASE_CATEGORY: ${{ vars.RELEASE_CATEGORY || 'xm-ticket' }}
   RELEASE_VERSION: ${{ inputs.version }}
